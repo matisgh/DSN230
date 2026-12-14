@@ -1,1 +1,1 @@
-
+Un système de captation du volume sonore qui passe au rouge lorsque le bruit fait par les personnes présentes dans la bibliothèque est trop fort. Il a pour but d'avertir les gens et de garder la bibliothèque silencieuse.
